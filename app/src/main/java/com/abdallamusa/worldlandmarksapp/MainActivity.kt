@@ -55,12 +55,12 @@ spinner.onItemSelectedListener = this
         id: Long
     ) {
 
-        if (position == 0) return
+        if (position == 0) return // to not call google search for the first item
         val selectedItem = spinner?.getItemAtPosition(position)
 
         val textToBeSearched = selectedItem?.toString()
 
-        textToBeSearched?.let {
+        textToBeSearched?.let { // make sure to use non-null text to be searched
             val googleUrlWithText = "https://www.google.com/search?q=$it"
             val intent = Intent(Intent.ACTION_VIEW, googleUrlWithText.toUri())
             startActivity(intent)
