@@ -54,13 +54,20 @@ spinner.onItemSelectedListener = this
         position: Int,
         id: Long
     ) {
-        val selectedItem =spinner?.getItemAtPosition(position)
 
-        val textToBeSearched = selectedItem.toString()
+        if (position == 0) return
+        val selectedItem = spinner?.getItemAtPosition(position)
 
-        val googleUrlWithText = "https://www.google.com/search?q=$textToBeSearched"
-        val intent = Intent(Intent.ACTION_VIEW , googleUrlWithText.toUri())
-startActivity(intent)
+        val textToBeSearched = selectedItem?.toString()
+
+        textToBeSearched?.let {
+            val googleUrlWithText = "https://www.google.com/search?q=$it"
+            val intent = Intent(Intent.ACTION_VIEW, googleUrlWithText.toUri())
+            startActivity(intent)
+        }
+
+
+
     }
 
     override fun onNothingSelected(p0: AdapterView<*>?) {

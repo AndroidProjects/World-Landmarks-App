@@ -4,6 +4,7 @@
 
 
     <string-array name="landmarks_array">
+        <item>Please select a landmark</item>
             <item>Great Pyramid of Giza</item>
             <item>Eiffel Tower</item>
             <item>Taj Mahal</item>
