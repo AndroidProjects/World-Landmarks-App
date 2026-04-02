@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">World Landmarks App</string>
+    <string name="select_landmark">Select Landmark:</string>
+
+
+    <string-array name="landmarks_array">
+            <item>Great Pyramid of Giza</item>
+            <item>Eiffel Tower</item>
+            <item>Taj Mahal</item>
+            <item>Machu Picchu</item>
+            <item>Colosseum</item>
+            <item>Statue of Liberty</item>
+            <item>Great Wall of China</item>
+            <item>Petra</item>
+            <item>Mount Fuji</item>
+            <item>Stonehenge</item>
+        </string-array>
+
+</resources>
